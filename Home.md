@@ -19,6 +19,8 @@
 
   &nbsp;&nbsp;&nbsp;&nbsp;Our service supports both English and Korean, with better performance, 
   comparison with other services such as '**WhatTheFont**', '**What Font Is**', '**국립한글박물관**'.
+  ![table](https://user-images.githubusercontent.com/37866832/96076845-4bfd6a80-0ee9-11eb-8c3a-882eaa379efb.png)
+
 
 
 ## User stories
