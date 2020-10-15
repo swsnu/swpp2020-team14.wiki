@@ -1,3 +1,9 @@
+# Team 14 : Fontopia!
+
+## Abstract
+
+## Competitive landscape
+
 ## Features
 
 ### Feature 01: Upload new photo
@@ -209,3 +215,5 @@ _(2) The user clicks "more detail" button next to the font, and can move to [det
 **Acceptance test:** 
 
 When the user clicks the hyperlink to download or purchase link, the user can move to download website of desired font
+
+## UI
