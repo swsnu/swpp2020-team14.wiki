@@ -2,9 +2,26 @@
 
 ## Abstract
 
+    These days, design has been evolved along with the rapid growth of industries.
+  However, as the industries gets bigger and more complexed, the demand for 'neat design' has grown
+  so that the spotlight moved to the 'fonts'.
+
+    As such, tons of fonts are being released every year, but there are still many issues including copyright.
+  We aim 'Font detection & Recommendation Service' to resolve these issues. We also provide several personal services as well.  
+
+## Customer
+
+    Our target involves both **professional typographic designers**, 
+  and **everyone who wants to create a PowerPoint slide or a poster**
+  **with beautiful typesettings**
+
 ## Competitive landscape
 
-## Features
+    Our service supports both English and Korean, with better performance, 
+  comparison with other services such as 'WhatTheFont', 'What Font Is', '국립한글박물관'.
+
+
+## User stories
 
 ### Feature 01: Upload new photo
 
@@ -129,15 +146,15 @@ Acceptance Test:
 (1) User, who signed up our website, fills the empty slot by above features(1 or 2).
 (2) Click 'Find' button. Check if the described table of results appears. Check any font, and click 'select the font' button. 
 
-### Feature 06:
+### Feature 06: Upload a design
 
-### Feature 07:
+### Feature 07: 'Like' another user's design
 
-### Feature 08:
+### Feature 08: Create comment on another user's design
 
-### Feature 09:
+### Feature 09: Edit comments
 
-### Feature 10:
+### Feature 10: Delete comments
 
 ### Feature 11: Update font database
 
@@ -216,4 +233,4 @@ _(2) The user clicks "more detail" button next to the font, and can move to [det
 
 When the user clicks the hyperlink to download or purchase link, the user can move to download website of desired font
 
-## UI
+## User Interface Requirements
