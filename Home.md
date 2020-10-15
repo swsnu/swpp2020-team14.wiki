@@ -148,14 +148,79 @@ _(4) If check a checkbox among result items and then click 'select the font' but
 (2) Click 'Find' button. Check if the described table of results appears. Check any font, and click 'select the font' button. <br>
 
 ### Feature 06: Upload a design
+**Actors:** User who wants to upload his/her design
+
+**Precondition**: The user is signed in, and the comment he/she wants to written by him/her.
+
+**Trigger**: The user clicks `delete` button next to the `commment`. It is only visible when the comment is written by that user.
+
+**Exceptions:** Only the author can delete the comment.
+
+**Accpetance test:**
+
+1. The user in /design. 
+
+1. The user is sent to the page with new uploaded design
 
 ### Feature 07: 'Like' another user's design
+**Actors:** User who wants to show his/her like to everyone
+
+**Precondition**: The user is signed in, and the photo he/she wants to give a like souuld be visible.
+**Trigger**: The user clicks `delete` button next to the `commment`. It is only visible when the comment is written by that user.
+
+**Exceptions:** Only the author can delete the comment.
+
+**Accpetance test:**
+
+1. The user in /design/:design_id/. 
+
+1. The user is sent to the same page, without the designated comment.
 
 ### Feature 08: Create comment on another user's design
+**Actors:** User who wants to create his/her comment
+
+**Precondition**: The user is signed in, and the comment he/she wants to written by him/her.
+
+**Trigger**: The user clicks `delete` button next to the `commment`. It is only visible when the comment is written by that user.
+
+**Exceptions:** Only the author can delete the comment.
+
+**Accpetance test:**
+
+1. The user in /design/:design_id/. 
+
+1. The user is sent to the same page, without the designated comment.
 
 ### Feature 09: Edit comments
 
+**Actors:** User who wants to edit his/her comment
+
+**Precondition**: The user is signed in, and the comment he/she wants to written by him/her.
+
+**Trigger**: The user clicks `edit` button next to the `commment`. It is only visible when the comment is written by that user.
+
+**Exceptions:** Only the author can edit the comment.
+
+**Accpetance test:**
+
+1. The user in /design/:design_id/. 
+
+1. The user is sent to the same page, without the designated comment properly edited.
 ### Feature 10: Delete comments
+
+**Actors:** User who wants to delete his/her comment
+
+**Precondition**: The user is signed in, and the comment he/she wants to written by him/her.
+
+**Trigger**: The user clicks `delete` button next to the `commment`. It is only visible when the comment is written by that user.
+
+**Exceptions:** Only the author can delete the comment.
+
+**Accpetance test:**
+
+1. The user in /design/:design_id/. 
+
+1. The user is sent to the same page, without the designated comment.
 
 ### Feature 11: Update font database
 
