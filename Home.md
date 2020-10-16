@@ -25,127 +25,141 @@
 
 ## User stories
 
-### Feature 01: Upload new photo
+### Feature 01: Upload new photo to identify font in the photo
 
-**Actors:** User who wants to check the font of a photo  
+**Actors:** User  
 
-**Precondition:** User must signed up& signed in to use private page
+**Precondition:** User must signed up & signed in to use private page, user is on the [Private page 1]
 
 **Trigger:** User clicks 'upload a new photo' button on the [Private page 1]
 
 **Scenario:** <br>
 
-_(1) On the [Private page 1], there's a [big, rectangular empty slot]. Once user clicks 'upload a new photo' button next to the [big, rectangular empty slot], then <br>_
-_(2) The browse window pops up. User must select the photo to upload by clicking Ok button. If user clicks cancel button, return to the previous state. <br>_
-_(3) Then the empty slot is filled by the photo._<br>
-_(4) The photo has 'memo' property, 'font name' property below the [big, rectangular empty slot]. These are initially empty, and updated by clicking 'memo' or 'find' respectively._<br>
-_(5)  The uploaded photo is also added to the (Private)list of photos_<br>
+_ ※ As an initial condition, there's a [big, rectangular empty slot] on the [Private page 1]. <br>_
+_(1) When user clicks 'upload a new photo' button next to the [big, rectangular empty slot], <br>_
+_(2) Then browse window pops up. If user clicks cancel button, return to the previous state. <br>_
+_(3) Otherwise, user must select a photo to upload and click Ok button. <br>_
+_(4) Then the empty slot is filled by the photo. The uploaded photo is also added to the (Private)list of photos._<br>
+_(5) The photo has 'memo' property, 'font name' property below the [big, rectangular empty slot]. These are initially empty, and updated by clicking 'memo' or 'find' respectively._<br>
 
 **Exceptions:** The list of uploaded photos is full
 
 **Acceptance Test:**
 
-(1) User, who signed up our website, moves to [Private page 1], and then clicks 'upload a new photo' button.<br>
-(2) Then browse window pops up to find a photo. User select a photo in his/her local device, clicking Ok button.<br>
-(3) The empty slot in the [Private page 1] is filled with the selected photo.<br>
+(1) Given precondition, click 'upload a new photo' button. <br>
+(2) When browse window pops up to find a photo. Select a photo from local device and click Ok button. <br>
+(3) Then check the empty slot in the [Private page 1] is filled with the selected photo. <br>
 
-### Feature 02: View my photos
+### Feature 02: View the list of uploaded photos, and corresponding fonts
 
-**Actors:** User who wants to view the list of uploaded photos, and corresponding fonts
+**Actors:** User
 
-**Precondition:** User must signed up& signed in to use private page
+**Precondition:** User must signed up& signed in to use private page, user is on the [Private page 1]
 
 **Trigger:** User clicks 'my photos' button on the [Private page 1]
 
 **Scenario:**
 
-_(1) On the [Private page 1], next to the [big, rectangular empty slot], there's a_
-_'my photos' button. Once the button is clicked, then move to the [Private page 2]. _<br>
-_(2) The [Private page 2] shows uploaded photos, sorted by date. The page also provides 'delete' buttons._<br>
-_(3) If user clicks 'a' photo, then 'edit' button appears. Once click the 'edit' button,_
-_then return to the [Private page 1], while the empty slot is filled with the selected photo. _<br>
-
-_**Exceptions:** The list of photos is already empty_
+_ ※ As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a_
+_'my photos' button, initially deactivated. <br>
+_(1) When user's (Private)list of photos is not empty, then activate the 'my photos' button. <br>_
+_(2) When the button is activated, and clicked, then move to the [Private page 2]. <br>_
+_(3) The [Private page 2] shows uploaded photos sorted by date, and 'delete' button. <br>_
+_(4) When user clicks 'a' photo, then 'edit' button appears. <br>_
+_(5) When user clicks the 'edit' button, then return to the [Private page 1], while the [big, rectangular empty slot] is filled with the selected photo. <br>_
+_(6) Otherwise, When user clicks other buttons, then the 'edit' button disappears._
 
 **Acceptance Test:**
 
-(1) User, who signed up our website, moves to [Private page 1], and then clicks 'my photos' button.<br>
-(2) Then, move to the [Private page 2], which shows user list of uploaded photos sorted by date.<br>
-(3) Pick any photo, and see if edit button appears. Click the edit button and check if we returned to the [Private page 1], where the empty slot is filled with the selected photo. <br>
+(1) Given precondition, <br>
+(2) Click 'my photos' button. <br>
+(3) Then, move to the [Private page 2], which shows user the list of uploaded photos sorted by date. <br>
+(4) Then, pick any photo and see if edit button appears. <br>
+(5) Then, click the edit button and check if we returned to the [Private page 1], where the empty slot is filled with the selected photo. <br>
 
-### Feature 03: Delete photo
+### Feature 03: Delete some photos from the list of uploaded photos
 
-**Actors:** User who wants to delete a photo from the list of uploaded photos
+**Actors:** User
 
-**Precondition:** User must signed up& signed in to use his/her [Private page 2]
+**Precondition:** 
+
+(1) User must signed up& signed in to use private page
+(2) User's (Private)list of photos is not empty 
+(3) User is on the [Private page 2], via 'my photos' button on the [Private page 1]
 
 **Trigger:** User clicks 'delete' button on the [Private page 2]
 
 **Scenario:** 
 
-_(1) Check box appears for each photo, which is shown on the list._
-_Ok button, Cancel button also appear on the page<br>_
-_(2) If we check these checkbox, and click Ok button, <br>_
-_show a prompt saying "Delete these items. Do you want to continue?"_<br>
-_This prompt also has Yes or No button. If we click Yes, then delete the checked photos._<br>
-_(3) If we click Cancel button, return to the previous state(2. View my photos), regardless of checked items._<br>
-
-**Exceptions:** User didn't check anything, but clicks Ok button
+_ ※ As an initial condition, on the [Private page 2], next to the list of photos, there's a_
+_'delete' button. <br>
+_(1) When user clicks the 'delete' button, then check box appears for each photo, which is shown on the list and Ok and Cancel buttons also appear below the list of photos, where Ok button is initially deactivated while Cancel button is not. <br>_
+_(2) When user checks these checkbox, then Ok button is activated. <br>_
+_(3) When we click Cancel button, return to the initial condition, regardless of checked items. <br>_
+_(4) When user clicks the Ok button, then show a prompt saying "Delete these items. Do you want to continue?" which also has Yes & No buttons. <br>_
+_(5) When we click Yes, then delete the checked photos. <br>_
+_(6) When we click No button, return to the previous state(2). <br>_
 
 **Acceptance Test:**
 
-(1) User, who signed up our website, moves to [Private page 1], and then clicks 'my photos' button.<br>
-(2) Then, move to the [Private page 2], which shows user list of uploaded photos sorted by date.<br>
-(3) Click 'delete' button on the [Private page 2], then see if check box appears to each listed photo.<br>
-(4) Check some photos, and check if Ok/Cancel buttons appear. And then, click 'Ok' button.<br>
+(1) Given precondition, <br>
+(2) Click 'delete' button, <br>
+(3) Then see if check box appears to each listed photo. <br>
+(4) Check some photos, and then check if Ok/Cancel buttons appear <br>
+(5) Then, click the 'Ok' button. <br>
 
-### Feature 04: Add memo (and edit it after) to photo
+### Feature 04: Add memo on a photo in the list of uploaded photos, and edit it
 
-**Actors:** User who wants to add a memo on a photo in the list of uploaded photos
+**Actors:** User
 
-**Precondition:** User must signed up& signed in to use private page
+**Precondition:** User must signed up& signed in to use private page, user is on the [Private page 1]
 
 **Trigger:** User clicks 'memo' button on the [Private page 1]
 
 **Scenario:** 
 
-_(1) The 'memo' button is next to the [big, rectangular empty slot]. Once user clicked the_
-_memo button, then the memo slot(initially empty), which is below to the [big, rectangular empty slot], is activated to be modified._<br>
-_(2) Ok& Cancel button also appear below to the memo slot. By clicking Ok, save the modification. and deactivate the memo slot. If we click Cancel, do not save the modification, and just deactivate the memo slot._<br>
-
-**Exceptions:** The [big, rectangular empty slot] is empty
+_ ※ As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a_
+_'memo' button, initially deactivated. <br>
+_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'memo' button is activated._
+_(2) Then, when user clicks the 'memo' button, the memo slot(initially empty), which is below to the [big, rectangular empty slot], is activated to be modified and Ok & Cancel buttons also appear below to the memo slot. <br>_
+_(3) Then, user can type anything to the memo slot. <br>_
+_(4) When user clicks Ok, save the modification and deactivate the memo slot. <br>_
+_(5) When user clicks Cancel, do not save the modification, and just deactivate the memo slot. <br>_
 
 **Acceptance Test:**
 
-(1) User, who signed up our website, fills the empty slot by above features(1 or 2).<br>
-(2) Click 'memo' button on the [Private page 1]. If a memo slot appears, write anything and then click 'Ok' button which also appears below the memo slot.<br>
+(1) Given precondition, fill the [big, rectangular empty slot] by uploading a photo, or editing a photo from the [Private page 2]. <br>
+(2) Then click 'memo' button on the [Private page 1]. <br>
+(3) When a memo slot appears, write anything <br>
+(4) Then click 'Ok' button which also appears below the memo slot. <br>
 
-### Feature 05: View font analysis of photo
+### Feature 05: Analyze a photo
 
-**Actors:** User who wants to analyze an photo from the list of uploaded photos 
+**Actors:** User 
 
-**Precondition:** User must signed up& signed in to use private page
+**Precondition:** User must signed up& signed in to use private page, user is on the [Private page 1]
 
-**Trigger:** User clicks 'Find' button on the [Private page 1]
+**Trigger:** User clicks 'find' button on the [Private page 1]
 
 **Scenario:** 
 
-_(1) Next to the [big, rectangular empty slot], there is a 'Find' button. Once the button is clicked, then_ 
-_Find similar fonts, where similarity must ensured(over a certain number), by DL.<br>_
-_(2) Note that each font is not just a font. It also includes similarity, price(including ) and popularity(User cannot modify the popularity. It's modified by administrator on DB)_<br>
-_(3) Provides the corresponding result with filter, 'select the font' button. Each item on the result also has a checkbox to select. The filter performs sort by 'similarity' or 'price' or 'popularity'. This result is below to the memo slot._<br>
-_(4) If check a checkbox among result items and then click 'select the font' button, the font name of the photo is replaced with the checked item's font name_<br>
+_ ※ As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a_
+_'find' button, initially deactivated. <br>_
+_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'find' button is activated._
+_(2) When user clicks the 'find' button, then find similar fonts with their corresponding prices, popularities, where similarity must ensured(over a certain number). <br>_
+_(3) Then, the result is provided with filter, and 'select the font' button. Each item on the result also has a checkbox to select. The filter performs sort by 'similarity' or 'price' or 'popularity'. This result is below to the memo slot. <br>_
+_(4) When user checks a checkbox among result items and then click 'select the font' button, the font name of the photo is replaced with the checked item's font name. <br>_
 
 **Exceptions:**
 
-(1) The [big, rectangular empty slot] is empty<br>
-(2) There's no font over certain similarity<br>
-(3) checking 'multiple' items<br>
+(1) There's no font over certain similarity<br>
+(2) Checking 'multiple' items<br>
 
 **Acceptance Test:**
 
-(1) User, who signed up our website, fills the empty slot by above features(1 or 2).<br>
-(2) Click 'Find' button. Check if the described table of results appears. Check any font, and click 'select the font' button. <br>
+(1) Given precondition, fills the empty slot by uploading a new photo, or editing a photo from [Private page 2]. <br>
+(2) Then, click 'find' button and check if the described table of results appears. <br>
+(3) When the result appears, then check any font and click 'select the font' button. <br>
 
 ### Feature 06: Upload a design
 **Actors:** User who wants to upload his/her design
