@@ -35,7 +35,7 @@
 
 **Scenario:** <br>
 
-_ ※ As an initial condition, there's a [big, rectangular empty slot] on the [Private page 1]. <br>_
+_ "※" As an initial condition, there's a [big, rectangular empty slot] on the [Private page 1]. <br>_
 _(1) When user clicks 'upload a new photo' button next to the [big, rectangular empty slot], <br>_
 _(2) Then browse window pops up. If user clicks cancel button, return to the previous state. <br>_
 _(3) Otherwise, user must select a photo to upload and click Ok button. <br>_
