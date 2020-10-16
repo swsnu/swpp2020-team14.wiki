@@ -35,12 +35,12 @@
 
 **Scenario:** <br>
 
-_ "※" As an initial condition, there's a [big, rectangular empty slot] on the [Private page 1]. <br>_
+_As an initial condition, there's a [big, rectangular empty slot] on the [Private page 1]. <br>_
 _(1) When user clicks 'upload a new photo' button next to the [big, rectangular empty slot], <br>_
 _(2) Then browse window pops up. If user clicks cancel button, return to the previous state. <br>_
 _(3) Otherwise, user must select a photo to upload and click Ok button. <br>_
 _(4) Then the empty slot is filled by the photo. The uploaded photo is also added to the (Private)list of photos._<br>
-_(5) The photo has 'memo' property, 'font name' property below the [big, rectangular empty slot]. These are initially empty, and updated by clicking 'memo' or 'find' respectively._<br>
+_(5) The photo has 'memo' property, 'font name' property below the [big, rectangular empty slot]. These are initially empty, and updated by clicking 'memo' or 'find' respectively. <br>_
 
 **Exceptions:** The list of uploaded photos is full
 
@@ -60,14 +60,13 @@ _(5) The photo has 'memo' property, 'font name' property below the [big, rectang
 
 **Scenario:**
 
-_ ※ As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a_
-_'my photos' button, initially deactivated. <br>
+_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'my photos' button, initially deactivated. <br>_
 _(1) When user's (Private)list of photos is not empty, then activate the 'my photos' button. <br>_
 _(2) When the button is activated, and clicked, then move to the [Private page 2]. <br>_
 _(3) The [Private page 2] shows uploaded photos sorted by date, and 'delete' button. <br>_
 _(4) When user clicks 'a' photo, then 'edit' button appears. <br>_
 _(5) When user clicks the 'edit' button, then return to the [Private page 1], while the [big, rectangular empty slot] is filled with the selected photo. <br>_
-_(6) Otherwise, When user clicks other buttons, then the 'edit' button disappears._
+_(6) Otherwise, When user clicks other buttons, then the 'edit' button disappears. <br>_
 
 **Acceptance Test:**
 
@@ -83,16 +82,15 @@ _(6) Otherwise, When user clicks other buttons, then the 'edit' button disappear
 
 **Precondition:** 
 
-(1) User must signed up& signed in to use private page
-(2) User's (Private)list of photos is not empty 
-(3) User is on the [Private page 2], via 'my photos' button on the [Private page 1]
+(1) User must signed up& signed in to use private page <br>
+(2) User's (Private)list of photos is not empty <br>
+(3) User is on the [Private page 2], via 'my photos' button on the [Private page 1] <br>
 
 **Trigger:** User clicks 'delete' button on the [Private page 2]
 
 **Scenario:** 
 
-_ ※ As an initial condition, on the [Private page 2], next to the list of photos, there's a_
-_'delete' button. <br>
+_As an initial condition, on the [Private page 2], next to the list of photos, there's a 'delete' button. <br>_
 _(1) When user clicks the 'delete' button, then check box appears for each photo, which is shown on the list and Ok and Cancel buttons also appear below the list of photos, where Ok button is initially deactivated while Cancel button is not. <br>_
 _(2) When user checks these checkbox, then Ok button is activated. <br>_
 _(3) When we click Cancel button, return to the initial condition, regardless of checked items. <br>_
@@ -118,9 +116,8 @@ _(6) When we click No button, return to the previous state(2). <br>_
 
 **Scenario:** 
 
-_ ※ As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a_
-_'memo' button, initially deactivated. <br>
-_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'memo' button is activated._
+_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'memo' button, initially deactivated. <br>_
+_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'memo' button is activated. <br>_
 _(2) Then, when user clicks the 'memo' button, the memo slot(initially empty), which is below to the [big, rectangular empty slot], is activated to be modified and Ok & Cancel buttons also appear below to the memo slot. <br>_
 _(3) Then, user can type anything to the memo slot. <br>_
 _(4) When user clicks Ok, save the modification and deactivate the memo slot. <br>_
@@ -143,17 +140,16 @@ _(5) When user clicks Cancel, do not save the modification, and just deactivate 
 
 **Scenario:** 
 
-_ ※ As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a_
-_'find' button, initially deactivated. <br>_
-_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'find' button is activated._
+_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'find' button, initially deactivated. <br>_
+_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'find' button is activated. <br>_
 _(2) When user clicks the 'find' button, then find similar fonts with their corresponding prices, popularities, where similarity must ensured(over a certain number). <br>_
 _(3) Then, the result is provided with filter, and 'select the font' button. Each item on the result also has a checkbox to select. The filter performs sort by 'similarity' or 'price' or 'popularity'. This result is below to the memo slot. <br>_
 _(4) When user checks a checkbox among result items and then click 'select the font' button, the font name of the photo is replaced with the checked item's font name. <br>_
 
 **Exceptions:**
 
-(1) There's no font over certain similarity<br>
-(2) Checking 'multiple' items<br>
+(1) There's no font over certain similarity <br>
+(2) Checking 'multiple' items <br>
 
 **Acceptance Test:**
 
