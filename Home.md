@@ -3,7 +3,7 @@
 ## Abstract
 
   &nbsp;&nbsp;&nbsp;&nbsp;These days, design has been evolved along with the rapid growth of industries.
-  However, as the industries gets bigger and more complexed, the demand for 'neat design' has grown
+  However, as the industries get bigger and more complexed, the demand for 'neat design' has grown
   so that the spotlight moved to the '**fonts**'.
 
   &nbsp;&nbsp;&nbsp;&nbsp;As such, tons of fonts are being released every year, but there are still many issues including copyright.
