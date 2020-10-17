@@ -63,7 +63,7 @@ _(5) On the [Private page 1], there is a 'Main' button. When user clicks the but
 
 **Scenario:**
 
-_(Scenario 1)_
+_(Scenario 1) <br>_
 _As an initial condition, on the [Main page], there's a 'My Images' button, initially deactivated. <br>_
 _(1) When user's (Private)list of photos is not empty, then activate the 'My Images' button. <br>_
 _(2) When the button is activated, and clicked, then move to the [My Images]. <br>_
@@ -73,7 +73,7 @@ _(5) When user clicks the 'edit' button, then return to the [Private page 1], wh
 _(6) Otherwise, When user clicks other buttons, then the 'edit' button disappears. <br>_
 _(7) When user clicks 'Main' button, then redirect to the [Main page]. <br>_
 
-_(Scenario 2)_
+_(Scenario 2) <br>_
 _As an initial condition, on the [Private page 1], next to the [big, rectangular slot], there's a 'My Images' button, initially deactivated. <br>_
 _(1)~(7) Same with the (Scenario 1)
 
