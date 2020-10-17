@@ -345,5 +345,4 @@ As an initial condition, on the [View Article 1] page, there's a 'Post' button a
 
 ## User Interface Requirements
 
-Visit:
-https://drive.google.com/file/d/1hTMFUueaFJN1h3DYQTTBk2IM0S6LOpNy/view?usp=sharing
+![](https://user-images.githubusercontent.com/11328376/96333172-49df0b80-10a3-11eb-9f0c-b309c3a63ba2.png)
