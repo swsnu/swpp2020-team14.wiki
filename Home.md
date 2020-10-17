@@ -25,31 +25,30 @@
 
 ## User stories
 
-### Feature 01: Upload new photo to identify font in the photo
+### Feature 01: Upload a photo to identify its font 
 
 **Actors:** User  
 
-**Precondition:** User must signed up & signed in to use private page, user is on the [Private page 1]
+**Precondition:** User must signed up & signed in to use private page, user is on the [Main page]
 
-
-**Trigger:** User clicks 'upload a new photo' button on the [Private page 1]
+**Trigger:** User clicks 'Upload New image' button on the [Main page]
 
 **Scenario:** <br>
 
-_As an initial condition, there's a [big, rectangular empty slot] on the [Private page 1]. <br>_
-_(1) When user clicks 'upload a new photo' button next to the [big, rectangular empty slot], <br>_
+_As an initial condition, on the [Main page], there's a 'Upload New image' button. <br>_
+_(1) When user clicks 'Upload New image' button on the [Main page], move to the [Private page 1]. <br>_
 _(2) Then browse window pops up. If user clicks cancel button, return to the previous state. <br>_
 _(3) Otherwise, user must select a photo to upload and click Ok button. <br>_
-_(4) Then the empty slot is filled by the photo. The uploaded photo is also added to the (Private)list of photos._<br>
-_(5) The photo has 'memo' property, 'font name' property below the [big, rectangular empty slot]. These are initially empty, and updated by clicking 'memo' or 'find' respectively. <br>_
+_(4) Then move to the [Private page 1]. On the [Private page 1], there is a [big, rectangular slot]. The slot is filled by the selected photo. The uploaded photo is also added to the (Private)list of photos._<br>
+_(5) The photo has 'memo' property, 'font name' property below the [big, rectangular empty slot]. These are initially empty, and updated by clicking 'memo' or 'Font Analysis!' respectively. <br>_
 
 **Exceptions:** The list of uploaded photos is full
 
 **Acceptance Test:**
 
-(1) Given precondition, click 'upload a new photo' button. <br>
+(1) Given precondition, click 'Upload New image' button. <br>
 (2) When browse window pops up to find a photo. Select a photo from local device and click Ok button. <br>
-(3) Then check the empty slot in the [Private page 1] is filled with the selected photo. <br>
+(3) Then check if we moved to the [Private page 1] and the [big, rectangular slot] is filled with the selected photo. <br>
 
 ### Feature 02: View the list of uploaded photos, and corresponding fonts
 
