@@ -7,7 +7,7 @@
   so that the spotlight moved to the '**fonts**'.
 
   &nbsp;&nbsp;&nbsp;&nbsp;As such, tons of fonts are being released every year, but there are still many issues including copyright.
-  We aim '**Font detection & Recommendation Service**' to resolve these issues. We also provide several personal services as well.  
+  We aim '**Font detection and Recommendation Service**' to resolve these issues. We also provide several personal services as well.  
 
 ## Customer
 
@@ -29,7 +29,7 @@
 
 **Actors:** User  
 
-**Precondition:** User must signed up & signed in to use private page, user is on the [Main page]
+**Precondition:** User must signed up and signed in to use private page, user is on the [Main page]
 
 **Trigger:** User clicks 'Upload New image' button on the [Main page]
 
@@ -40,6 +40,7 @@ _(1) When user clicks 'Upload New image' button on the [Main page], move to the 
 _(2) Then browse window pops up. If user clicks cancel button, return to the previous state. <br>_
 _(3) Otherwise, user must select a photo to upload and click Ok button. <br>_
 _(4) Then move to the [Private page 1]. On the [Private page 1], there is a [big, rectangular slot]. The slot is filled by the selected photo. The uploaded photo is also added to the (Private)list of photos._<br>
+_(5) On the [Private page 1], there is a 'Main' button. When user clicks the button, then redirect to the [Main page]. <br>_
 
 **Exceptions:** The list of uploaded photos is full
 
@@ -55,7 +56,7 @@ _(4) Then move to the [Private page 1]. On the [Private page 1], there is a [big
 
 **Precondition:** 
 
-(1) User must signed up & signed in to use private page 
+(1) User must signed up and signed in to use private page 
 (2) User is on the [Main page] or [Private page 1]
 
 **Trigger:** User clicks 'My Images' button on the [Main page] or the [Private page 1]
@@ -70,10 +71,11 @@ _(3) The [My Images] shows uploaded photos sorted by date, and 'delete' button. 
 _(4) When user clicks 'a' photo, then 'edit' button appears. <br>_
 _(5) When user clicks the 'edit' button, then return to the [Private page 1], while the [big, rectangular slot] is filled with the selected photo. <br>_
 _(6) Otherwise, When user clicks other buttons, then the 'edit' button disappears. <br>_
+_(7) When user clicks 'Main' button, then redirect to the [Main page]. <br>_
 
 _(Scenario 2)_
 _As an initial condition, on the [Private page 1], next to the [big, rectangular slot], there's a 'My Images' button, initially deactivated. <br>_
-_(1)~(6) Same with the (Scenario 1)
+_(1)~(7) Same with the (Scenario 1)
 
 **Acceptance Test:**
 
@@ -89,7 +91,7 @@ _(1)~(6) Same with the (Scenario 1)
 
 **Precondition:** 
 
-(1) User must signed up & signed in to use private page <br>
+(1) User must signed up and signed in to use private page <br>
 (2) User's (Private)list of photos is not empty <br>
 (3) User is on the [My Images], via 'My Images' button on the [Main page] or the [Private page 1] <br>
 
@@ -117,7 +119,7 @@ _(6) When we click No button, return to the previous state(2). <br>_
 
 **Actors:** User
 
-**Precondition:** User must signed up & signed in to use private page, user is on the [Private page 1]
+**Precondition:** User must signed up and signed in to use private page, user is on the [Private page 1]
 
 **Trigger:** User clicks 'memo' button on the [Private page 1]
 
@@ -141,7 +143,7 @@ _(5) When user clicks Cancel, do not save the modification, and just deactivate 
 
 **Actors:** User 
 
-**Precondition:** User must signed up & signed in to use private page, user is on the [Private page 1]
+**Precondition:** User must signed up and signed in to use private page, user is on the [Private page 1]
 
 **Trigger:** User clicks 'Font Analysis!' button on the [Private page 1]
 
@@ -149,9 +151,10 @@ _(5) When user clicks Cancel, do not save the modification, and just deactivate 
 
 _As an initial condition, on the [Private page 1], next to the [big, rectangular slot], there's a 'Font Analysis!' button, initially deactivated. <br>_
 _(1) When the [big, rectangular slot] is filled with a photo, then the 'Font Analysis!' button is activated. <br>_
-_(2) When user clicks the 'Font Analysis!' button, then move the the [Font Analysis Result]. In the [Font Analysis Result], user can find similar fonts with their corresponding prices, popularities, where similarity must ensured(over a certain number). <br>_
-_(3) Then, the result is provided with filter, and 'select the font' button. Each item on the result also has a checkbox to select. The filter performs sort by 'similarity' or 'price' or 'popularity'. This result is below to the memo slot. <br>_
-_(4) When user checks a checkbox among result items and then click 'select the font' button, the font name of the photo is replaced with the checked item's font name. <br>_
+_(2) When user clicks the 'Font Analysis!' button, then redirect to the [Font Analysis Result]. In the [Font Analysis Result], user can find similar fonts with their corresponding prices(free or need license), popularities, where similarity must ensured(over a certain number). <br>_
+_(3) Then, the result is provided with filter, and 'select the font' button. Each item on the result also has a checkbox to select. The filter performs sort by 'similarity'. <br>_
+_(4) When user checks a checkbox among result items and then clicks 'select the font' button, the font name of the photo is replaced with the checked item's font name and redirect to the [Private page 1]. <br>_
+_(5) On the [Font Analysis Result], when user clicks 'back' button, then do nothing and redirect to the [Private page 1]. <br>_
 
 **Exceptions:**
 
@@ -160,8 +163,8 @@ _(4) When user checks a checkbox among result items and then click 'select the f
 
 **Acceptance Test:**
 
-(1) Given precondition, fills the slot by uploading a new photo, or editing a photo from [Private page 2]. <br>
-(2) Then, click 'Font Analysis!' button and check if we moved to the [Fony Analysis Result], and the described table of results appears. <br>
+(1) Given precondition, fills the slot by uploading a new photo, or editing a photo from [My Images]. <br>
+(2) Then, click 'Font Analysis!' button and check if we moved to the [Font Analysis Result], and the described table of results appears. <br>
 (3) When the result appears, then check any font and click 'select the font' button. <br>
 
 ### Feature 06: Upload a design
