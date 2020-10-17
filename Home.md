@@ -148,9 +148,9 @@ _(5) When user clicks Cancel, do not save the modification, and just deactivate 
 
 **Scenario:** 
 
-_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'Font Analysis!' button, initially deactivated. <br>_
-_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'Font Analysis!' button is activated. <br>_
-_(2) When user clicks the 'Font Analysis!' button, then find similar fonts with their corresponding prices, popularities, where similarity must ensured(over a certain number). <br>_
+_As an initial condition, on the [Private page 1], next to the [big, rectangular slot], there's a 'Font Analysis!' button, initially deactivated. <br>_
+_(1) When the [big, rectangular slot] is filled with a photo, then the 'Font Analysis!' button is activated. <br>_
+_(2) When user clicks the 'Font Analysis!' button, then move the the [Font Analysis Result]. In the [Font Analysis Result], user can find similar fonts with their corresponding prices, popularities, where similarity must ensured(over a certain number). <br>_
 _(3) Then, the result is provided with filter, and 'select the font' button. Each item on the result also has a checkbox to select. The filter performs sort by 'similarity' or 'price' or 'popularity'. This result is below to the memo slot. <br>_
 _(4) When user checks a checkbox among result items and then click 'select the font' button, the font name of the photo is replaced with the checked item's font name. <br>_
 
@@ -161,8 +161,8 @@ _(4) When user checks a checkbox among result items and then click 'select the f
 
 **Acceptance Test:**
 
-(1) Given precondition, fills the empty slot by uploading a new photo, or editing a photo from [Private page 2]. <br>
-(2) Then, click 'Font Analysis!' button and check if the described table of results appears. <br>
+(1) Given precondition, fills the slot by uploading a new photo, or editing a photo from [Private page 2]. <br>
+(2) Then, click 'Font Analysis!' button and check if we moved to the [Fony Analysis Result], and the described table of results appears. <br>
 (3) When the result appears, then check any font and click 'select the font' button. <br>
 
 ### Feature 06: Upload a design
