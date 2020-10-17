@@ -31,6 +31,7 @@
 
 **Precondition:** User must signed up & signed in to use private page, user is on the [Private page 1]
 
+
 **Trigger:** User clicks 'upload a new photo' button on the [Private page 1]
 
 **Scenario:** <br>
@@ -54,25 +55,33 @@ _(5) The photo has 'memo' property, 'font name' property below the [big, rectang
 
 **Actors:** User
 
-**Precondition:** User must signed up& signed in to use private page, user is on the [Private page 1]
+**Precondition:** 
 
-**Trigger:** User clicks 'my photos' button on the [Private page 1]
+(1) User must signed up & signed in to use private page 
+(2) User is on the [Main page] or [Private page 1]
+
+**Trigger:** User clicks 'My Images' button on the [Main page] or the [Private page 1]
 
 **Scenario:**
 
-_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'my photos' button, initially deactivated. <br>_
-_(1) When user's (Private)list of photos is not empty, then activate the 'my photos' button. <br>_
-_(2) When the button is activated, and clicked, then move to the [Private page 2]. <br>_
-_(3) The [Private page 2] shows uploaded photos sorted by date, and 'delete' button. <br>_
+_(Scenario 1)_
+_As an initial condition, on the [Main page], there's a 'My Images' button, initially deactivated. <br>_
+_(1) When user's (Private)list of photos is not empty, then activate the 'My Images' button. <br>_
+_(2) When the button is activated, and clicked, then move to the [My Images]. <br>_
+_(3) The [My Images] shows uploaded photos sorted by date, and 'delete' button. <br>_
 _(4) When user clicks 'a' photo, then 'edit' button appears. <br>_
 _(5) When user clicks the 'edit' button, then return to the [Private page 1], while the [big, rectangular empty slot] is filled with the selected photo. <br>_
 _(6) Otherwise, When user clicks other buttons, then the 'edit' button disappears. <br>_
 
+_(Scenario 2)_
+_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'My Images' button, initially deactivated. <br>_
+_(1)~(6) Same with the (Scenario 1)
+
 **Acceptance Test:**
 
 (1) Given precondition, <br>
-(2) Click 'my photos' button. <br>
-(3) Then, move to the [Private page 2], which shows user the list of uploaded photos sorted by date. <br>
+(2) Click 'My Images' button. <br>
+(3) Then, move to the [My Images], which shows user the list of uploaded photos sorted by date. <br>
 (4) Then, pick any photo and see if edit button appears. <br>
 (5) Then, click the edit button and check if we returned to the [Private page 1], where the empty slot is filled with the selected photo. <br>
 
@@ -82,15 +91,15 @@ _(6) Otherwise, When user clicks other buttons, then the 'edit' button disappear
 
 **Precondition:** 
 
-(1) User must signed up& signed in to use private page <br>
+(1) User must signed up & signed in to use private page <br>
 (2) User's (Private)list of photos is not empty <br>
-(3) User is on the [Private page 2], via 'my photos' button on the [Private page 1] <br>
+(3) User is on the [My Images], via 'My Images' button on the [Main page] or the [Private page 1] <br>
 
-**Trigger:** User clicks 'delete' button on the [Private page 2]
+**Trigger:** User clicks 'delete' button on the [My Images]
 
 **Scenario:** 
 
-_As an initial condition, on the [Private page 2], next to the list of photos, there's a 'delete' button. <br>_
+_As an initial condition, on the [My Images], next to the list of photos, there's a 'delete' button. <br>_
 _(1) When user clicks the 'delete' button, then check box appears for each photo, which is shown on the list and Ok and Cancel buttons also appear below the list of photos, where Ok button is initially deactivated while Cancel button is not. <br>_
 _(2) When user checks these checkbox, then Ok button is activated. <br>_
 _(3) When we click Cancel button, return to the initial condition, regardless of checked items. <br>_
@@ -110,7 +119,7 @@ _(6) When we click No button, return to the previous state(2). <br>_
 
 **Actors:** User
 
-**Precondition:** User must signed up& signed in to use private page, user is on the [Private page 1]
+**Precondition:** User must signed up & signed in to use private page, user is on the [Private page 1]
 
 **Trigger:** User clicks 'memo' button on the [Private page 1]
 
@@ -125,7 +134,7 @@ _(5) When user clicks Cancel, do not save the modification, and just deactivate 
 
 **Acceptance Test:**
 
-(1) Given precondition, fill the [big, rectangular empty slot] by uploading a photo, or editing a photo from the [Private page 2]. <br>
+(1) Given precondition, fill the [big, rectangular empty slot] by uploading a photo, or editing a photo from the [My Images]. <br>
 (2) Then click 'memo' button on the [Private page 1]. <br>
 (3) When a memo slot appears, write anything <br>
 (4) Then click 'Ok' button which also appears below the memo slot. <br>
@@ -134,15 +143,15 @@ _(5) When user clicks Cancel, do not save the modification, and just deactivate 
 
 **Actors:** User 
 
-**Precondition:** User must signed up& signed in to use private page, user is on the [Private page 1]
+**Precondition:** User must signed up & signed in to use private page, user is on the [Private page 1]
 
-**Trigger:** User clicks 'find' button on the [Private page 1]
+**Trigger:** User clicks 'Font Analysis!' button on the [Private page 1]
 
 **Scenario:** 
 
-_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'find' button, initially deactivated. <br>_
-_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'find' button is activated. <br>_
-_(2) When user clicks the 'find' button, then find similar fonts with their corresponding prices, popularities, where similarity must ensured(over a certain number). <br>_
+_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'Font Analysis!' button, initially deactivated. <br>_
+_(1) When the [big, rectangular empty slot] is filled with a photo, then the 'Font Analysis!' button is activated. <br>_
+_(2) When user clicks the 'Font Analysis!' button, then find similar fonts with their corresponding prices, popularities, where similarity must ensured(over a certain number). <br>_
 _(3) Then, the result is provided with filter, and 'select the font' button. Each item on the result also has a checkbox to select. The filter performs sort by 'similarity' or 'price' or 'popularity'. This result is below to the memo slot. <br>_
 _(4) When user checks a checkbox among result items and then click 'select the font' button, the font name of the photo is replaced with the checked item's font name. <br>_
 
@@ -154,7 +163,7 @@ _(4) When user checks a checkbox among result items and then click 'select the f
 **Acceptance Test:**
 
 (1) Given precondition, fills the empty slot by uploading a new photo, or editing a photo from [Private page 2]. <br>
-(2) Then, click 'find' button and check if the described table of results appears. <br>
+(2) Then, click 'Font Analysis!' button and check if the described table of results appears. <br>
 (3) When the result appears, then check any font and click 'select the font' button. <br>
 
 ### Feature 06: Upload a design
@@ -273,7 +282,7 @@ The user access specific font by #1. [font analysis page] of user's uploaded pho
 
 **Scenario:**
 
-(Scenario 1)
+_(Scenario 1)_
 
 _(1) The user browses [trending fonts page], and find an interesting font._
 _(2) The user clicks "more detail" button next to the font, and can move to [detailed font page] of selected font._
