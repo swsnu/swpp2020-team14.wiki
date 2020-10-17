@@ -40,7 +40,6 @@ _(1) When user clicks 'Upload New image' button on the [Main page], move to the 
 _(2) Then browse window pops up. If user clicks cancel button, return to the previous state. <br>_
 _(3) Otherwise, user must select a photo to upload and click Ok button. <br>_
 _(4) Then move to the [Private page 1]. On the [Private page 1], there is a [big, rectangular slot]. The slot is filled by the selected photo. The uploaded photo is also added to the (Private)list of photos._<br>
-_(5) The photo has 'memo' property, 'font name' property below the [big, rectangular empty slot]. These are initially empty, and updated by clicking 'memo' or 'Font Analysis!' respectively. <br>_
 
 **Exceptions:** The list of uploaded photos is full
 
@@ -69,11 +68,11 @@ _(1) When user's (Private)list of photos is not empty, then activate the 'My Ima
 _(2) When the button is activated, and clicked, then move to the [My Images]. <br>_
 _(3) The [My Images] shows uploaded photos sorted by date, and 'delete' button. <br>_
 _(4) When user clicks 'a' photo, then 'edit' button appears. <br>_
-_(5) When user clicks the 'edit' button, then return to the [Private page 1], while the [big, rectangular empty slot] is filled with the selected photo. <br>_
+_(5) When user clicks the 'edit' button, then return to the [Private page 1], while the [big, rectangular slot] is filled with the selected photo. <br>_
 _(6) Otherwise, When user clicks other buttons, then the 'edit' button disappears. <br>_
 
 _(Scenario 2)_
-_As an initial condition, on the [Private page 1], next to the [big, rectangular empty slot], there's a 'My Images' button, initially deactivated. <br>_
+_As an initial condition, on the [Private page 1], next to the [big, rectangular slot], there's a 'My Images' button, initially deactivated. <br>_
 _(1)~(6) Same with the (Scenario 1)
 
 **Acceptance Test:**
@@ -82,7 +81,7 @@ _(1)~(6) Same with the (Scenario 1)
 (2) Click 'My Images' button. <br>
 (3) Then, move to the [My Images], which shows user the list of uploaded photos sorted by date. <br>
 (4) Then, pick any photo and see if edit button appears. <br>
-(5) Then, click the edit button and check if we returned to the [Private page 1], where the empty slot is filled with the selected photo. <br>
+(5) Then, click the edit button and check if we returned to the [Private page 1], where the [big, rectangular slot] is filled with the selected photo. <br>
 
 ### Feature 03: Delete some photos from the list of uploaded photos
 
@@ -133,7 +132,7 @@ _(5) When user clicks Cancel, do not save the modification, and just deactivate 
 
 **Acceptance Test:**
 
-(1) Given precondition, fill the [big, rectangular empty slot] by uploading a photo, or editing a photo from the [My Images]. <br>
+(1) Given precondition, fill the [big, rectangular slot] by uploading a photo, or editing a photo from the [My Images]. <br>
 (2) Then click 'memo' button on the [Private page 1]. <br>
 (3) When a memo slot appears, write anything <br>
 (4) Then click 'Ok' button which also appears below the memo slot. <br>
