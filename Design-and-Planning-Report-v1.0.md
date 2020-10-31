@@ -22,7 +22,7 @@ The diagram of Fig. 3 shows Django models defined in our backend service. One-to
 
 <Figure 3. Django Models' UML diagram>
 
-![Model%20ffa844caf4624f94b49bba8f1c3366e8/Untitled.png](Model%20ffa844caf4624f94b49bba8f1c3366e8/Untitled.png)
+![Model](https://user-images.githubusercontent.com/12743061/97775273-be857000-1ba2-11eb-8a74-b10a9001d46d.png)
 
 The following is the description of each model.
 
@@ -369,7 +369,7 @@ On clicking Font analysis button, the user is redirected by **pushing history** 
 
 #### Algorithms
 
-- `onInit()`: Send request of `GET /api/article/${article_id}` to fetch the article content into state `article` object. Then, call `loadComment()`.
+- `onInit()`: Send request of `GET /api/article/${article_id}` to fetch the article content into state `article` object. Then, call `loadComment()`.
 - `onMemoChanged()`: Set `memo` state as text area.
 - `onUpdateMemoClicked()`: Send `PUT /api/photo/:photo_id` with JSON body whose `memo` field is the argument `memo`.
 
@@ -623,7 +623,7 @@ This component displays an article and its comments. The component consists of a
 
 #### Algorithms
 
-- `onInit()`: send request of `GET /api/article/${article_id}` to fetch the article content into state `article` object. Then, call `loadComment()`.
+- `onInit()`: send request of `GET /api/article/${article_id}` to fetch the article content into state `article` object. Then, call `loadComment()`.
 - `loadComment()`: first, set the state `loaded` to `false`. send request of GET `/api/article/${article_id}/comment` to fetch the comment list to state `comments` object. Set the state `loaded` to `true`.
 - `onEdit()`: redirect to `/article/${article_id}`.
 - `onDelete()`: first, set state `is_deleting` to true. Then, send request of `DELETE /api/article/${article_id}`. As soon as the response JSON object (call `response`) is retrieved, set state `is_deleting` to false, and do the following:
@@ -668,7 +668,7 @@ There is a `<input>` button next to the text area, whose attribute `type` equals
 
 #### Algorithms
 
-- `onInit()`: send request of `GET /api/article/${article_id}` to fetch the article content into state `article` object. Then, set the state `loaded` to true.
+- `onInit()`: send request of `GET /api/article/${article_id}` to fetch the article content into state `article` object. Then, set the state `loaded` to true.
 - `onClickEdit(c)`: Set state `edit_target` to `c.id` and state `comment_body` to `c.content`.
 - `onClickDelete(c)`: Call the props function `onDelete(c)`.
 - `onClickSubmit()`: Call the props function `onSubmit(edit_target, comment_body)` where both arguments are from state.
@@ -678,7 +678,7 @@ There is a `<input>` button next to the text area, whose attribute `type` equals
 
 # 3. Implementation Plan
 
-<table class="collection-content"><thead><tr><th>Feature</th><th>Sprint #</th><th>Assignee</th></tr></thead><tbody><tr><td>Model Implementation</td><td>2</td><td>@이 제욱 </td></tr><tr><td>View /signin</td><td>3</td><td>@제성 정 </td></tr><tr><td>View /signup</td><td>3</td><td>@제성 정 </td></tr><tr><td>View /my-page</td><td>3</td><td>@제성 정 </td></tr><tr><td>View /my-page/photo</td><td>3</td><td>@제성 정 </td></tr><tr><td>View /my-page/photo/:photo_id</td><td>3</td><td>@제성 정 </td></tr><tr><td>View /my-page/photo/:photo_id/report</td><td>3</td><td>@제성 정 </td></tr><tr><td>View /article, /my-page/article</td><td>3</td><td>@S SW </td></tr><tr><td>Component ArticleList</td><td>3</td><td>@S SW </td></tr><tr><td>View /article/create, /article/:article_id/edit</td><td>3</td><td>@S SW </td></tr><tr><td>Component ArticleEdit</td><td>3</td><td>@S SW </td></tr><tr><td>View /article/:article_id</td><td>3</td><td>@S SW </td></tr><tr><td>Component ArticleDetail</td><td>3</td><td>@S SW </td></tr><tr><td>Component FontDetail</td><td>3</td><td>@S SW </td></tr><tr><td>Component FontList</td><td>3</td><td>@S SW </td></tr><tr><td>View /font, /font/:font_id</td><td>3</td><td>@S SW </td></tr><tr><td>API /api/signup, /api/signin, /api/signout</td><td>3</td><td>@희진 문 </td></tr><tr><td>API /api/article, /api/article/*</td><td>3</td><td>@희진 문 </td></tr><tr><td>API /api/photo, /api/photo/*</td><td>3</td><td>@희진 문 </td></tr><tr><td>API /api/font, /api/font/*</td><td>3</td><td>@희진 문 </td></tr><tr><td>ML model integration</td><td>4</td><td>@S SW </td></tr></tbody></table>
+<table class="collection-content"><thead><tr><th>Feature</th><th>Sprint #</th><th>Assignee</th></tr></thead><tbody><tr><td>Model Implementation</td><td>2</td><td>JaeWook Lee</td></tr><tr><td>View /signin</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /signup</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /my-page</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /my-page/photo</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /my-page/photo/:photo_id</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /my-page/photo/:photo_id/report</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /article, /my-page/article</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component ArticleList</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>View /article/create, /article/:article_id/edit</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component ArticleEdit</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>View /article/:article_id</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component ArticleDetail</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component FontDetail</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component FontList</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>View /font, /font/:font_id</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>API /api/signup, /api/signin, /api/signout</td><td>3</td><td>HeeJin Moon</td></tr><tr><td>API /api/article, /api/article/*</td><td>3</td><td>HeeJin Moon</td></tr><tr><td>API /api/photo, /api/photo/*</td><td>3</td><td>HeeJin Moon</td></tr><tr><td>API /api/font, /api/font/*</td><td>3</td><td>HeeJin Moon</td></tr><tr><td>ML model integration</td><td>4</td><td>SeungWon Shin</td></tr></tbody></table>
 
 # 4. Testing Plan
 
