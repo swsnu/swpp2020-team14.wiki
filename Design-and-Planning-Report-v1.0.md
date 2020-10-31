@@ -678,7 +678,29 @@ There is a `<input>` button next to the text area, whose attribute `type` equals
 
 # 3. Implementation Plan
 
-<table class="collection-content"><thead><tr><th>Feature</th><th>Sprint #</th><th>Assignee</th></tr></thead><tbody><tr><td>Model Implementation</td><td>2</td><td>JaeWook Lee</td></tr><tr><td>View /signin</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /signup</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /my-page</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /my-page/photo</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /my-page/photo/:photo_id</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /my-page/photo/:photo_id/report</td><td>3</td><td>JeSeong Jeong</td></tr><tr><td>View /article, /my-page/article</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component ArticleList</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>View /article/create, /article/:article_id/edit</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component ArticleEdit</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>View /article/:article_id</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component ArticleDetail</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component FontDetail</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>Component FontList</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>View /font, /font/:font_id</td><td>3</td><td>SeungWon Shin</td></tr><tr><td>API /api/signup, /api/signin, /api/signout</td><td>3</td><td>HeeJin Moon</td></tr><tr><td>API /api/article, /api/article/*</td><td>3</td><td>HeeJin Moon</td></tr><tr><td>API /api/photo, /api/photo/*</td><td>3</td><td>HeeJin Moon</td></tr><tr><td>API /api/font, /api/font/*</td><td>3</td><td>HeeJin Moon</td></tr><tr><td>ML model integration</td><td>4</td><td>SeungWon Shin</td></tr></tbody></table>
+| Feature | Difficulty | Time(hour) | Sprint # | Assignee |
+|---------|------------|------------|----------|----------|
+|Model Implementation	|5	|15	|2	|Seungwon Shin|
+|View /signin	|2	|2	|3	|JeSeong Jung|
+|View /signup	|2	|2	|3	|JeSeong Jung|
+|View /my-page	|2	|2	|3	|JeSeong Jung|
+|View /my-page/photo	|2	|2	|3	|JeSeong Jung|
+|View/my-page/photo/:photo_id	|2	|2	|3	|JeSeong Jung|
+|View /my-page/photo/:photo_id/report	|2	|2	|3	|JeSeong Jung|
+|View /article, /my-page/article	|2	|2	|3	|JaeWook Lee|
+|Component ArticleList	|3	|4	|3	|JaeWook Lee|
+|View /article/create, /article/:article_id/edit	|3	|4	|3	|JaeWook Lee|
+|Component ArticleEdit	|3	|4	|3	|JaeWook Lee|
+|View /article/:article_id	|3	|4	|3	|Seungwon Shin|
+|Component ArticleDetail	|3	|2	|3	|Seungwon Shin|
+|Component FontDetail	|2	|2	|3	|Seungwon Shin|
+|Component FontList	|2	|2	|3	|Seungwon Shin|
+|View /font, /font/:font_id	|2	|2	|3	|Seungwon Shin|
+|API /api/signup, /api/signin, /api/signout	|3	|4	|3	|HeeJin Moon|
+|API /api/article, /api/article/*	|3	|4	|3	|HeeJin Moon|
+|API /api/photo, /api/photo/*	|3	|4	|3	|HeeJin Moon|
+|API /api/font, /api/font/*	|3	|4	|3	|HeeJin Moon|
+|ML model integration	|3	|5	|4	|Seungwon Shin|
 
 # 4. Testing Plan
 
